@@ -38,5 +38,17 @@
 13. At the end of this process, you will to additional layers on the map: **building** and **landuse**. And in the data display panel under the map, you will be able to browse all four layers. The **building** and the **landuse** tables will be filtered with respect to the visible region of the map whereas **household** and **individual** layers won't depend on the map. And on the right hand side, you can see a small information box listing the number of records in each imported layer.
 <img width="1428" alt="image" src="https://github.com/TomorrowsCities/tomorrowcities/assets/2515171/d58ae905-0029-4320-9084-537b20da3860">
 
+14. Select *SETTINGS* tab and select only **BUILDING** from Infrastructure and **FLOOD** from Hazard and click **CALCULATE**. And wait for the progress bar stop.
+<img width="392" alt="image" src="https://github.com/TomorrowsCities/tomorrowcities/assets/2515171/0943a40c-6556-472e-9dc0-d24e54a234f1">
+
+15. After the calculation, the impact metrics will appear right below the map. The metrics are region-specific so in order to see the overall metrics for the city, zoom out to see the entire exposure data. The metric widgets will be updated immediately.
+<img width="799" alt="image" src="https://github.com/TomorrowsCities/tomorrowcities/assets/2515171/e4f40bad-4959-495b-89cb-e4cab7d7b9dd">
+
+16. The definitions of the impact metrics will be displayed when you hover on the metrics. To learn more information about the metrics, click the help button right besides the metrics.
+<img width="187" alt="image" src="https://github.com/TomorrowsCities/tomorrowcities/assets/2515171/9be46b2c-41e8-4612-b3a4-daa5da5f921a">
+
+17. If you want to see which buildings are affected by the flood, first hide **landuse** and **intensity** layers to able to see buildings clearly. Then navigate around the map to detect the red-colored buildings. If you click one of them, the **DETAIL** panels will populate attributes of the selected building. The most important attribute is **ds** which indicates the damage state of the selected building. The impact metrics are also displayed in a building-level fashion. For instance **metric5** here is 2 which means that there are two households affected by the flood. 
+<img width="729" alt="image" src="https://github.com/TomorrowsCities/tomorrowcities/assets/2515171/6f563309-f7ce-4662-8a0d-8f02a15e4ef6">
+
 
 
