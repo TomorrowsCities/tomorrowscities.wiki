@@ -23,3 +23,20 @@
 8. After loading, the density map will be displayed on the map. The intensity measures will also be displayed as a tabular data just below the map. When you navigate in the map, only the intensity measures in the bounded area will be shown.
 <img width="650" alt="image" src="https://github.com/TomorrowsCities/tomorrowcities/assets/2515171/bd486e03-2f38-4c40-9f3f-22095aa323f4">
 
+9. By using the checkbox on top of the map, you can hide/show the density map. For other layers you will import soon, there will be additional checkboxes. Hiding a layer has no effect in calculations.
+<img width="222" alt="image" src="https://github.com/TomorrowsCities/tomorrowcities/assets/2515171/5d163eda-e072-4c4c-bae1-e90f45cdfed5">
+
+10. Go up one level by double clicking "..".
+<img width="353" alt="image" src="https://github.com/TomorrowsCities/tomorrowcities/assets/2515171/35ded7b4-51fb-45dd-afce-7fe54b8b7743">
+
+11. Enter *madhesi* folder with double-click. Madhesi is one of the working groups in Rapti for which exposure data has been generated. 
+<img width="300" alt="image" src="https://github.com/TomorrowsCities/tomorrowcities/assets/2515171/1b3fbb5f-0c79-471e-9df7-e94f94f18937">
+
+12. Under this folder, load **building**, **household**, **individual**, and **landuse** layers in any order by double-clicking. When you double-click one of them, wait until the progress bar stopped before moving on the next layer.
+<img width="302" alt="image" src="https://github.com/TomorrowsCities/tomorrowcities/assets/2515171/b561bbb4-859c-4663-89db-35630d3293c5">
+
+13. At the end of this process, you will to additional layers on the map: **building** and **landuse**. And in the data display panel under the map, you will be able to browse all four layers. The **building** and the **landuse** tables will be filtered with respect to the visible region of the map whereas **household** and **individual** layers won't depend on the map. And on the right hand side, you can see a small information box listing the number of records in each imported layer.
+<img width="1428" alt="image" src="https://github.com/TomorrowsCities/tomorrowcities/assets/2515171/d58ae905-0029-4320-9084-537b20da3860">
+
+
+
