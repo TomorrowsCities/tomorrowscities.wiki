@@ -50,5 +50,5 @@
 17. If you want to see which buildings are affected by the flood, first hide **landuse** and **intensity** layers to able to see buildings clearly. Then navigate around the map to detect the red-colored buildings. If you click one of them, the **DETAIL** panels will populate attributes of the selected building. The most important attribute is **ds** which indicates the damage state of the selected building. The impact metrics are also displayed in a building-level fashion. For instance **metric5** here is 2 which means that there are two households affected by the flood. 
 <img width="729" alt="image" src="https://github.com/TomorrowsCities/tomorrowcities/assets/2515171/6f563309-f7ce-4662-8a0d-8f02a15e4ef6">
 
-
-
+18. If want to export the damage states and the impact metrics, you can download building layer as a GeoJSON or CSV file.
+<img width="463" alt="image" src="https://github.com/TomorrowsCities/tomorrowcities/assets/2515171/272c3019-28cc-4c0d-9ae4-f5d0ac65dd76">
