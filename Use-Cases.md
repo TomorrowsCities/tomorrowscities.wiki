@@ -1,3 +1,17 @@
+Summary:
+
+|City      |Working Group |Infrastructure|Flood             |Earthquake|Landslide|
+|----------|--------------|--------------|------------------|----------|---------|
+|Nablus    |Women         |Building      |:heavy_check_mark:|          |         |
+|Rapti     |Madhesi       |Building      |:heavy_check_mark:|          |         |
+
+
+
+# Nablus
+## Flood + Building
+
+
+
 # Rapti
 
 ## Flood + Building
