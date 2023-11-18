@@ -42,9 +42,10 @@ where
 * **eduattstat** is the education level
 * **indivfacid** is the facility (school or workspace) that the individual is associated with
 
-# Hazard
+# Hazard and Vulnerability/Fragility
+
 ## Landslide
-For landslide calculation, we need to prepare two data files: fragility curves and susceptibility map.
+For landslide calculation, we need to prepare two data files: susceptibility map and fragility curves.
 
 ### Susceptibility Map
 Landslide susceptibility map is simply a collection of zones each of which has one of the susceptibility values of 'low', 'medium', or 'high'. The susceptibility attribute is a categorical variable. The format is suggested to be GeoJSON with WGS84 Coordinate Reference System (EPSG:4326).
@@ -56,9 +57,8 @@ Landslide susceptibility map is simply a collection of zones each of which has o
 |2 |low           |MULTIPOLYGON (((82.68074 27.79833, 82.68025 27... |
 |3 |high          |MULTIPOLYGON (((82.62131 27.86873, 82.62120 27... |
 
-# Vulnerability
-## Fragility for landslide hazard
-The fragility is a tabular data which 's closely linked to the building layer and landslide susceptibility map. A sample is given below,
+### Fragility for landslide hazard
+The fragility for landslide hazard is a tabular data which 's closely linked to the building layer and landslide susceptibility map. A sample is given below,
 
 |expstr|susceptibility|minor|moderate|severe|
 |------|--------------|-----|--------|------|
