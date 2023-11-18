@@ -1,6 +1,5 @@
-# Data Preparation
-## Exposure
-### Building
+# Exposure
+## Building
 The building layer of the exposure is presented by a tabular data attached with the geometry of the buildings.
 
 |zoneid| bldid | nhouse | residents | specialfac | expstr          | fptarea | geometry     | 
@@ -8,7 +7,7 @@ The building layer of the exposure is presented by a tabular data attached with 
 |4     | 17    | 41     | 178       | 0          |RCi+HC+18s+ResCom| 111     | MultiPolygon |
 
 
-### Household
+## Household
 Households are defined in a tabular format whose attributes are shown below:
 
 |bldid|hhid|income|nind|commfacid|
@@ -23,7 +22,7 @@ where
 * **nind (integer)** is the number of individuals living in the household
 * **commfacid (integer)** is the building identifier of the community facility. In Tomorrow's Cities, it is used to define the hospital associated with the household. 
 
-### Individual
+## Individual
 Individual layer is a tabular data which can be stored in Excel or JSON format.
 The attributes are:
 
@@ -43,10 +42,10 @@ where
 * **eduattstat** is the education level
 * **indivfacid** is the facility (school or workspace) that the individual is associated with
 
-## Landslide
+# Landslide
 For landslide calculation, we need to prepare two data files: fragility curves and susceptibility map.
 
-### Susceptibility Map
+## Susceptibility Map
 Landslide susceptibility map is simply a collection of zones each of which has one of the susceptibility values of 'low', 'medium', or 'high'. The susceptibility attribute is a categorical variable.
 
 |id|susceptibility|geometry|
@@ -57,7 +56,7 @@ Landslide susceptibility map is simply a collection of zones each of which has o
 |3 |high          |MULTIPOLYGON (((82.62131 27.86873, 82.62120 27... |
 
 
-### Fragility
+## Fragility
 The fragility is a tabular data which 's closely linked to the building layer and landslide susceptibility map. A sample is given below,
 
 |expstr|susceptibility|minor|moderate|severe|
