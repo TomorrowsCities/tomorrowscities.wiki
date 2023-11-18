@@ -42,7 +42,7 @@ where
 * **eduattstat** is the education level
 * **indivfacid** is the facility (school or workspace) that the individual is associated with
 
-# Hazard and Vulnerability/Fragility
+# Hazard and Vulnerability
 
 ## Landslide
 For landslide calculation, we need to prepare two data files: susceptibility map and fragility curves.
