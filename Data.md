@@ -56,7 +56,7 @@ Landslide susceptibility map is simply a collection of zones each of which has o
 |2 |low           |MULTIPOLYGON (((82.68074 27.79833, 82.68025 27... |
 |3 |high          |MULTIPOLYGON (((82.62131 27.86873, 82.62120 27... |
 
-#Vulnerability
+# Vulnerability
 ## Fragility for landslide hazard
 The fragility is a tabular data which 's closely linked to the building layer and landslide susceptibility map. A sample is given below,
 
