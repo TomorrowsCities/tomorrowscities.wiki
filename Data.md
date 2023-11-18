@@ -46,7 +46,7 @@ where
 For landslide calculation, we need to prepare two data files: fragility curves and susceptibility map.
 
 ## Susceptibility Map
-Landslide susceptibility map is simply a collection of zones each of which has one of the susceptibility values of 'low', 'medium', or 'high'. The susceptibility attribute is a categorical variable.
+Landslide susceptibility map is simply a collection of zones each of which has one of the susceptibility values of 'low', 'medium', or 'high'. The susceptibility attribute is a categorical variable. The format is suggested to be GeoJSON with WGS84 Coordinate Reference System (EPSG:4326).
 
 |id|susceptibility|geometry|
 |--|--------------|--------|
