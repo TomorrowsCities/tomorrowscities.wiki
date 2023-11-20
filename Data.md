@@ -58,12 +58,12 @@ It is a density map stored as a single-channel GeoTIFF file. The intensity measu
 ### Fragility for landslide hazard
 The fragility for landslide hazard is a tabular data which 's closely linked to the building layer and landslide susceptibility map. A sample is given below,
 
-|expstr|susceptibility|minor|moderate|severe|
-|------|--------------|-----|--------|------|
-|Adb+HC| 	low   |0.01 	|0.02 	|0.03|
-|Adb+HC|	low   |0.03 	|0.04 	|0.05|
-|Adb+HC|	high  |0.06 	|0.08 	|0.09| 
-|LSS1  |        low   |0.02     |0.05   |0.02| 
+|expstr|susceptibility|minor|moderate|severe|description|
+|------|--------------|-----|--------|------|-----------|
+|Adb+HC| 	low   |0.01 	|0.02 	|0.03|          |
+|Adb+HC|	low   |0.03 	|0.04 	|0.05|          |
+|Adb+HC|	high  |0.06 	|0.08 	|0.09|          |
+|LSS1  |        low   |0.02     |0.05   |0.02|power grid|
 
 where 
 * **expstr** is the taxonomy strings of the buildings. For buildings, we only use material type and code level whereas for the power and road structures, it can be anything as long as they match exposure.
