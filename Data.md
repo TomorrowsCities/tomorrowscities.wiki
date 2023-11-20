@@ -48,7 +48,7 @@ where
 For landslide calculation, we need to prepare two data files: susceptibility map and fragility curves.
 
 ### Susceptibility Map
-It is a density map stored as a single-channel GeoTIFF file. The intensity measures are of chart type and contain these values:
+It is a density map stored as a single-channel GeoTIFF file. The intensity measures are of char data type and contain these integers values:
 
 * 0: no data
 * 1: low susceptibility
