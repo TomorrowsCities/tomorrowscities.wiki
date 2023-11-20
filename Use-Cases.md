@@ -1,11 +1,11 @@
 Summary:
 
-|City      |Working Group |Infrastructure|Flood             |Earthquake        |Landslide         |
-|----------|--------------|--------------|------------------|------------------|------------------|
-|Nablus    |Women         |Building      |:heavy_check_mark:|                  |                  |
-|Rapti     |Madhesi       |Building      |:heavy_check_mark:|                  |:heavy_check_mark:|
-|          |              |Power         |                  |                  |:heavy_check_mark:|
-|          |              |Road(1)         |:heavy_check_mark:|:heavy_check_mark:(2)|:heavy_check_mark:|
+|City      |Working Group |Infrastructure|Flood               |Earthquake           |Landslide         |
+|----------|--------------|--------------|--------------------|---------------------|------------------|
+|Nablus    |Women         |Building      |:heavy_check_mark:  |                     |                  |
+|Rapti     |Madhesi       |Building      |:heavy_check_mark:  |                     |:heavy_check_mark:|
+|          |              |Power         |                    |:heavy_check_mark:(2)|:heavy_check_mark:|
+|          |              |Road(1)       |:heavy_check_mark:  |:heavy_check_mark:(2)|:heavy_check_mark:|
 
 (1) redacted data
 (2) single-channel density
