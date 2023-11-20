@@ -4,7 +4,7 @@ Summary:
 |----------|--------------|--------------|------------------|------------------|------------------|
 |Nablus    |Women         |Building      |:heavy_check_mark:|                  |                  |
 |Rapti     |Madhesi       |Building      |:heavy_check_mark:|                  |:heavy_check_mark:|
-|          |              |Power         |                  |                  |                  |
+|          |              |Power         |                  |                  |:heavy_check_mark:|
 
 
 
