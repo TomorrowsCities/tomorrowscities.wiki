@@ -42,6 +42,28 @@ where
 * **eduattstat** is the education level
 * **indivfacid** is the facility (school or workspace) that the individual is associated with
 
+## Power Nodes
+node_id|pwr_plant|n_bldgs|fl_vuln|eq_frgl  |ls_frgl|geometry|
+|-------|---------|-------|-------|--------|--------|---------|
+|1      |1        |None   |HasuzSS |ESS1   |LSS1    |POINT (36.80602 -1.31293)|
+|2      |0        |0      |HazusPP |ESS1   |LSS1    |POINT (36.80302 -1.36646)|
+|3      |0        |3      |HassusSS|ESS1   |LSS1    |POINT (36.80302 -1.36646)|
+
+* **node_id** is a unique identifier for electrical power node.
+* **pwr_plant** indicates that the power node is a generator/power source
+when it is set to 1 or True.
+* **n_bldgs** is used for the nodes which distributes electricity to the
+neighboring building. If this attribute is a positive value then it will used
+to distribute power to the neighbors. Such nodes are called *server* nodes.
+* **fl_vuln** is the taxonomy string used for the structural power node building
+in flood analysis.
+* **eq_frgl** earthquake fragility
+* **ls_frgl** landslide fragility
+
+Finally comes
+the geometry column which is simple a point coordinate in WGS84 coordinate
+reference system.
+
 # Hazard and Vulnerability
 
 ## Landslide
