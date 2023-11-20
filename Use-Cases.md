@@ -5,7 +5,9 @@ Summary:
 |Nablus    |Women         |Building      |:heavy_check_mark:|                  |                  |
 |Rapti     |Madhesi       |Building      |:heavy_check_mark:|                  |:heavy_check_mark:|
 |          |              |Power         |                  |                  |:heavy_check_mark:|
+|          |              |Road*         |                  |                  |:heavy_check_mark:|
 
+* incomplete data
 
 
 # Nablus
