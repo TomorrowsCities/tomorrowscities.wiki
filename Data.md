@@ -48,25 +48,24 @@ where
 For landslide calculation, we need to prepare two data files: susceptibility map and fragility curves.
 
 ### Susceptibility Map
-Landslide susceptibility map is simply a collection of zones each of which has one of the susceptibility values of 'low', 'medium', or 'high'. The susceptibility attribute is a categorical variable. The format is suggested to be GeoJSON with WGS84 Coordinate Reference System (EPSG:4326).
+It is a density map stored as a single-channel GeoTIFF file. The intensity measures are of chart type and contain these values:
 
-|id|susceptibility|geometry|
-|--|--------------|--------|
-|0 |low           |MULTIPOLYGON (((82.66785 27.80147, 82.66906 27... |
-|1 |medium        |MULTIPOLYGON (((82.60206 27.85078, 82.60202 27... |
-|2 |low           |MULTIPOLYGON (((82.68074 27.79833, 82.68025 27... |
-|3 |high          |MULTIPOLYGON (((82.62131 27.86873, 82.62120 27... |
+* 0: no data
+* 1: low susceptibility
+* 2: medium susceptibility
+* 3: high susceptibility
 
 ### Fragility for landslide hazard
 The fragility for landslide hazard is a tabular data which 's closely linked to the building layer and landslide susceptibility map. A sample is given below,
 
 |expstr|susceptibility|minor|moderate|severe|
 |------|--------------|-----|--------|------|
-|Adb+HC+10s+Edu| 	low 	|0.01 	|0.02 	|0.03|
-|Adb+HC+1s+Res |	low 	|0.03 	|0.04 	|0.05|
-|Adb+HC+1s+ResCom|	high |0.06 	|0.08 	|0.09| 
+|Adb+HC| 	low   |0.01 	|0.02 	|0.03|
+|Adb+HC|	low   |0.03 	|0.04 	|0.05|
+|Adb+HC|	high  |0.06 	|0.08 	|0.09| 
+|LSS1  |        low   |0.02     |0.05   |0.02| 
 
 where 
-* **expstr** is the taxonomy strings of the buildings. For every unique taxonomy in the building layer, there should be a record in landslide fragility. 
+* **expstr** is the taxonomy strings of the buildings. For buildings, we only use material type and code level whereas for the power and road structures, it can be anything as long as they match exposure.
 * **susceptibility** is a categorical variable that can take values of 'low', 'medium', or 'high'. These values should match the ones in the susceptibility map. 
 * **minor**, **moderate**, and **severe** columns represent the trigger levels for each of which collapse probabilities are provided. For instance, when the rainfall is 'moderate', a building with 'Adb+HC+10s+Edu' taxonomy located in a 'low' susceptibility zone has a collapse probability of 2%.
