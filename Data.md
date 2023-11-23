@@ -170,7 +170,6 @@ The fragility curves for buildings are defined as a tabular format as follows:
 | Adb+LC+LR | 0.00      | 9999      | 0.0165  | 0.128   | 0.227   | 0.462   | 0.371    | 0.326    | 0.328    | 0.346    | 0.07   | 0.15   | 0.50   | 1.00   |
 | BrM+LC+LR | 0.00      | 9999      | 0.057   | 0.098   | 0.147   | 0.223   | 0.406    | 0.404    | 0.358    | 0.31     | 0.07   | 0.15   | 0.50   | 1.00   |
 | RCi+LC+LR | 0.09 | 0.56 | 0.109 | 0.255 | 0.578 | 0.689 | 0.228 | 0.228 | 0.218 | 0.217 | 0.07 | 0.15 | 0.50 | 1.00 |  | Real |
-|-----------|------|------|-------|-------|-------|-------|-------|-------|-------|-------|------|------|------|------|--|------|
 | RCi+MC+LR | 0.10 | 0.57 | 0.137 | 0.633 | 1.577 | 2.016 | 0.223 | 0.223 | 0.223 | 0.223 | 0.07 | 0.15 | 0.50 | 1.00 |  | Real |
 
 There are four cumulative density functions described by mudsX_g/sigmadsX where X is between 1 and 4. Minimum and maximum periods (seconds) are also defined in the minperiod/maxperiod columns.
