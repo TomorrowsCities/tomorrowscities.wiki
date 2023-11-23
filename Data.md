@@ -93,7 +93,7 @@ where
 * **eduattstat** is the education level
 * **indivfacid** is the facility (school or workspace) that the individual is associated with
 
-## Power Nodes
+## Power Nodes/Edges
 node_id|pwr_plant|n_bldgs|fl_vuln|eq_frgl  |ls_frgl|ls_susceptibility|fl_water_depth|geometry|
 |-------|---------|-------|-------|--------|--------|-----------------|---------|----|
 |1      |1        |None   |HasuzSS |ESS1   |LSS1    |low |0.05|POINT (36.80602 -1.31293)|
@@ -119,6 +119,20 @@ when the density map does not cover the area where the power node is located in.
 ** **fl_water_depth** plays a similar role with **ls_susceptibility**. When the flood density map does
 not cover the power nodes, then you can assign water depth levels (meters) to individual power nodes.
 ** **geometry** is simply a point in WGS84 coordinate reference system.
+
+**Power Edges**
+The minimum required attributes of the edges is shown below:
+
+|edge_id|from_node|to_node|geometry|
+|---------|-------|-------|--------|
+|1        |2      |1   |LINESTRING (82.61515 27.80731, ...|
+|2        |3      |1   |LINESTRING (82.72634 27.68782, ...|
+|3        |1      |2   |LINESTRING (82.06824 27.80731, ...|
+
+where **edge_id** is the unique identifier of the transmission line between any two nodes.
+**from/to_node** attributes define the starting and ending nodes of the transmission line.
+Finally comes the geometry as a line string. For transmission lines, no taxonomy information
+is required.
 
 # Hazard and Vulnerability
 
