@@ -37,11 +37,12 @@ The building layer of the exposure is presented by a tabular data attached with 
 
 where
 
-* **zoneid (integer)** refers to the unique identitifer of the zone that building is located in. The features of the corresponding zone is described in a dedicated zone table.
+* **zoneid (integer)** refers to the unique identifier of the zone that building is located in. The features of the corresponding zone is described in a dedicated land use table.
 * **bldid (integer)** is a unique building identifier.
 * **nhouse (integer)** is the number of household in that building.
 * **residents (integer)** stores the number of individual live in the building.
-* **expstr (string)** 
+* **expstr (string)** is the taxonomy of the building.
+* **fptarea (float)** is the footprint area.
 
 ## Household
 Households are defined in a tabular format whose attributes are shown below:
@@ -79,11 +80,11 @@ where
 * **indivfacid** is the facility (school or workspace) that the individual is associated with
 
 ## Power Nodes
-node_id|pwr_plant|n_bldgs|fl_vuln|eq_frgl  |ls_frgl|geometry|
-|-------|---------|-------|-------|--------|--------|---------|
-|1      |1        |None   |HasuzSS |ESS1   |LSS1    |POINT (36.80602 -1.31293)|
-|2      |0        |0      |HazusPP |ESS1   |LSS1    |POINT (36.80302 -1.36646)|
-|3      |0        |3      |HassusSS|ESS1   |LSS1    |POINT (36.80302 -1.36646)|
+node_id|pwr_plant|n_bldgs|fl_vuln|eq_frgl  |ls_frgl|ls_susceptibility|fl_water_depth|geometry|
+|-------|---------|-------|-------|--------|--------|-----------------|---------|----|
+|1      |1        |None   |HasuzSS |ESS1   |LSS1    |low |0.05|POINT (36.80602 -1.31293)|
+|2      |0        |0      |HazusPP |ESS1   |LSS1    |None|None|ePOINT (36.80302 -1.36646)|
+|3      |0        |3      |HassusSS|ESS1   |LSS1    |high|0.1|POINT (36.80302 -1.36646)|
 
 * **node_id** is a unique identifier for electrical power node.
 * **pwr_plant** indicates that the power node is a generator/power source
@@ -91,14 +92,19 @@ when it is set to 1 or True.
 * **n_bldgs** is used for the nodes which distributes electricity to the
 neighboring building. If this attribute is a positive value then it will used
 to distribute power to the neighbors. Such nodes are called *server* nodes.
-* **fl_vuln** is the taxonomy string used for the structural power node building
-in flood analysis.
-* **eq_frgl** earthquake fragility
-* **ls_frgl** landslide fragility
-
-Finally comes
-the geometry column which is simple a point coordinate in WGS84 coordinate
-reference system.
+* **fl_vuln** is the taxonomy string used in flood analysis. This has to map to the taxonomy string 
+in the vulnerability.
+* **eq_frgl** is the taxonomy used for the earthquake fragility. 
+This should be one of the taxonomy string defined in the fragility data.
+* **ls_frgl** is similar to *eq_frgl* except this is for landslide fragility.
+* **ls_susceptibility** is an attribute to override the nearest neighbor approach during
+landslide intensity measure calculation. By default landslide susceptibility of a structure
+is determined by using nearest neighbor calculation. When this attribute is set to 'low', 'medium' or
+'high', the nearest neighbor-based susceptibility is overwritten. This attribute becomes handy
+when the density map does not cover the area where the power node is located in.
+** **fl_water_depth** plays a similar role with **ls_susceptibility**. When the flood density map does
+not cover the power nodes, then you can assign water depth levels (meters) to individual power nodes.
+** **geometry** is simply a point in WGS84 coordinate reference system.
 
 # Hazard and Vulnerability
 
