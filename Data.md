@@ -174,6 +174,26 @@ The fragility curves for buildings are defined as a tabular format as follows:
 
 There are four cumulative density functions described by mudsX_g/sigmadsX where X is between 1 and 4. Minimum and maximum periods (seconds) are also defined in the minperiod/maxperiod columns.
 
+### Fragility (Bridges)
+
+| vuln_string | med_slight | med_moderate | med_extensive | med_complete | dispersion |
+|-------------|------------|--------------|---------------|--------------|------------|
+| HWB1        | 0.40       | 0.50         | 0.70          | 0.90         | 0.6        |
+| HWB2        | 0.60       | 0.90         | 1.10          | 1.70         | 0.6        |
+| HWB3        | 0.80       | 1.00         | 1.20          | 1.70         | 0.6        |
+| HWB4        | 0.80       | 1.00         | 1.20          | 1.70         | 0.6        |
+| HWB5        | 0.25       | 0.35         | 0.45          | 0.70         | 0.6        |
+| HWB6        | 0.30       | 0.50         | 0.60          | 0.90         | 0.6        |
+
+
+### Fragility (Power Nodes)
+| vuln_string | med_Slight | med_Moderate | med_Extensive | med_Complete | beta_Slight | beta_Moderate | beta_Extensive | beta_Complete | description                                                         |
+|-------------|------------|--------------|---------------|--------------|-------------|---------------|----------------|---------------|---------------------------------------------------------------------|
+| ESS1        | 0.15       | 0.29         | 0.45          | 0.9          | 0.7         | 0.55          | 0.45           | 0.45          | Low Voltage (115 KV) Substation (Anchored/Seismic Components)       |
+| ESS2        | 0.13       | 0.26         | 0.34          | 0.74         | 0.65        | 0.5           | 0.4            | 0.4           | Low Voltage (115 KV) Substation (Unanchored/Standard Components)    |
+| ESS3        | 0.15       | 0.25         | 0.35          | 0.7          | 0.6         | 0.5           | 0.4            | 0.4           | Medium Voltage (230 KV) Substation (Anchored/Seismic Components)    |
+| ESS4        | 0.1        | 0.2          | 0.3           | 0.5          | 0.6         | 0.5           | 0.4            | 0.4           | Medium Voltage (230 KV) Substation (Unanchored/Standard Components) |
+
 ## Landslide
 For landslide calculation, we need to prepare two data files: susceptibility map and fragility curves.
 
