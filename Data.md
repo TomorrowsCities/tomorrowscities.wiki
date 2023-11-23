@@ -173,7 +173,7 @@ The fragility curves for buildings are defined as a tabular format as follows:
 |-----------|------|------|-------|-------|-------|-------|-------|-------|-------|-------|------|------|------|------|--|------|
 | RCi+MC+LR | 0.10 | 0.57 | 0.137 | 0.633 | 1.577 | 2.016 | 0.223 | 0.223 | 0.223 | 0.223 | 0.07 | 0.15 | 0.50 | 1.00 |  | Real |
 
-There are four cumulative density functions described by mudsX_g/sigmadsX where X is between 1 and 4.
+There are four cumulative density functions described by mudsX_g/sigmadsX where X is between 1 and 4. Minimum and maximum periods (seconds) are also defined in the minperiod/maxperiod columns.
 
 ## Landslide
 For landslide calculation, we need to prepare two data files: susceptibility map and fragility curves.
