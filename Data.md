@@ -207,13 +207,83 @@ It is a density map stored as a single-channel GeoTIFF file. The intensity measu
 
 ### Fragility for landslide hazard
 The fragility for landslide hazard is a tabular data which 's closely linked to the building layer and landslide susceptibility map. A sample is given below,
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
 
-|expstr|susceptibility|minor|moderate|severe|description|
-|------|--------------|-----|--------|------|-----------|
-|Adb+HC| 	low   |0.01 	|0.02 	|0.03|          |
-|Adb+HC|	low   |0.03 	|0.04 	|0.05|          |
-|Adb+HC|	high  |0.06 	|0.08 	|0.09|          |
-|LSS1  |        low   |0.02     |0.05   |0.02|power grid|
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:////Users/huseyin.kaya/Library/Group%20Containers/UBF8T346G9.Office/TemporaryItems/msohtmlclip/clip.htm">
+<link rel=File-List
+href="file:////Users/huseyin.kaya/Library/Group%20Containers/UBF8T346G9.Office/TemporaryItems/msohtmlclip/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:1.0in .75in 1.0in .75in;
+	mso-header-margin:.5in;
+	mso-footer-margin:.5in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{color:windowtext;
+	text-align:center;
+	vertical-align:top;}
+-->
+</style>
+</head>
+
+<body link=blue vlink=purple>
+
+
+| expstr | susceptibility | minor | moderate | severe | description |
+|--------|----------------|-------|----------|--------|-------------|
+Rci+HC | low | 0.025 | 0.05 | 0.1 |  
+Rci+HC | medium | 0.0625 | 0.125 | 0.25 |  
+Rci+HC | high | 0.125 | 0.25 | 0.5 |  
+LSS1 | low | 0 | 0.01 | 0.02 | electrical power nodes
+LSS1 | medium | 0.01 | 0.02 | 0.04 | electrical power nodes
+LSS1 | high | 0.03 | 0.04 | 0.08 | electrical power nodes
+roads | low | 0.0625 | 0.125 | 0.25 | any edge in road network
+roads | medium | 0.125 | 0.25 | 0.5 | any edge in road network
+roads | high | 0.25 | 0.5 | 1 | any edge in road network
+
+
+
+</body>
+
+</html>
+
 
 where 
 * **expstr** is the taxonomy strings of the buildings. For buildings, we only use material type and code level whereas for the power and road structures, it can be anything as long as they match exposure.
