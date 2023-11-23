@@ -153,9 +153,27 @@ The GVM's XML format is very simple. For demonstration purposes, we provide a sh
 ~~~
 
 ## Intensity Measures
-Whether it is flood, debris or earthquake, every hazard map should contain at least two properties: a point geometry and intensity measure denotes by 'im'. The data can be provided via GeoTIFF or GeoJSON format. TIFF files should contain CRS 
-information so that the engine could map the coordinates to a common CRS to conduct calculations.
+Whether it is flood, earthquake or landslide, all hazard maps are given as GeoTIFF files with embedded coordinate reference system of EPSG:4326, WGS84. During internal calculations, GeoTIFF files are temporarily converted into GeoDataFrames to speed up merging processes with other layers. 
 
+## Earthquake
+
+### Density Maps
+Earthquake density maps are usually provided by single-channel GeoTIFF files. Depending on the earthquake scenario,
+there could be many density maps involved. In this case, they can be merged into multi-band GeoTIFF files and 
+uploaded to the platform.
+
+### Fragility/Vulnerability (Buildings)
+The fragility curves for buildings are defined as a tabular format as follows:
+
+| expstr    | minperiod | maxperiod | muds1_g | muds2_g | muds3_g | muds4_g | sigmads1 | sigmads2 | sigmads3 | sigmads4 | dirds1 | dirds2 | dirds3 | dirds4 |
+|-----------|-----------|-----------|---------|---------|---------|---------|----------|----------|----------|----------|--------|--------|--------|--------|
+| Adb+LC+LR | 0.00      | 9999      | 0.0165  | 0.128   | 0.227   | 0.462   | 0.371    | 0.326    | 0.328    | 0.346    | 0.07   | 0.15   | 0.50   | 1.00   |
+| BrM+LC+LR | 0.00      | 9999      | 0.057   | 0.098   | 0.147   | 0.223   | 0.406    | 0.404    | 0.358    | 0.31     | 0.07   | 0.15   | 0.50   | 1.00   |
+| RCi+LC+LR | 0.09 | 0.56 | 0.109 | 0.255 | 0.578 | 0.689 | 0.228 | 0.228 | 0.218 | 0.217 | 0.07 | 0.15 | 0.50 | 1.00 |  | Real |
+|-----------|------|------|-------|-------|-------|-------|-------|-------|-------|-------|------|------|------|------|--|------|
+| RCi+MC+LR | 0.10 | 0.57 | 0.137 | 0.633 | 1.577 | 2.016 | 0.223 | 0.223 | 0.223 | 0.223 | 0.07 | 0.15 | 0.50 | 1.00 |  | Real |
+
+There are four cumulative density functions described by mudsX_g/sigmadsX where X is between 1 and 4.
 
 ## Landslide
 For landslide calculation, we need to prepare two data files: susceptibility map and fragility curves.
