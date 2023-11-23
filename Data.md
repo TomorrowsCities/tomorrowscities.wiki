@@ -26,6 +26,20 @@ density maps in single TIF file. This is especially useful for using multiple sp
 intensity maps. In order to convey which band corresponds to which spectral acceleration period, the bands
 in the GeoTIFF are labelled such as "PGA", "SA 0.3", "SA 1", etc.
 
+## Layers
+The layers supported by tomorrowcities are listed below.  In this section, we will cover all of them and provide information so that the users are able to generate data compatible to web application. Unless otherwise
+mentioned, all geo-spatial layers have WGS 84 coordinate reference system with EPSG:4326.
+
+* land use 
+* building
+* household
+* individual
+* intensity
+* fragility
+* vulnerability
+* power nodes
+* power edges
+
 # Exposure
 ## Building
 The building layer of the exposure is presented by a tabular data attached with the geometry of the buildings.
