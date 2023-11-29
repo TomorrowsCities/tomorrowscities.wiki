@@ -6,7 +6,7 @@ Tomorrow's Cities Decision Support Environment (TCDSE) is capable of conducting 
 If the data does not contain geo-spatial information, then spreadsheet formats such as
 Comma-Separated Values (*.csv) or Microsoft Excel (*.xlsx) can be used to store the data.
 
-**GeoGSON**
+**GeoJSON**
 The primary choice of the webapp to store geo-spatial information is GeoJSON for couple of reasons. 
 First, unlike SHP format, it doesn't require auxillary files so it is easy to transfer or load
 a GeoJSON file. Secondly, it is supported by QGIS and geopandas Python libraries. Another advantage is
