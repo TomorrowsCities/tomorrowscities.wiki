@@ -1,3 +1,6 @@
+# Exposure:
+# Hazard:
+# Vulnerability:
 # Metric: 
 ## Metric 1: Number of workers unemployed
 It denotes the number of invidivuals who lost their jobs based on any of the following conditions:
