@@ -1,0 +1,1 @@
+Definitions that are used in the app will be provided here.
