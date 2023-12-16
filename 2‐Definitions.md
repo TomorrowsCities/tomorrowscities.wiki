@@ -1,8 +1,11 @@
-# Exposure:
-# Hazard:
-# Vulnerability:
-# Metric: 
-## Metric 1: Number of workers unemployed
+# Exposure
+# Hazard
+# Vulnerability
+# Metrics 
+
+## Metric 1
+**Number of workers unemployed.**
+
 It denotes the number of invidivuals who lost their jobs based on any of the following conditions:
 
 * the associated workplace is damaged beyond a threshold
@@ -10,7 +13,9 @@ It denotes the number of invidivuals who lost their jobs based on any of the fol
 * the associated workplace can not be reached from the building that the individual lives in via
 transportation network.
 
-## Metric 2: Number of children with no access to education
+## Metric 2
+**Number of children with no access to education.**
+
 Similar to the first metrics but individual here refers to individuals associated with a school.
 This metric takes place when any of the following conditions holds:
 
@@ -19,7 +24,9 @@ This metric takes place when any of the following conditions holds:
 * the school can not be reached from the building that the individual lives in via
 transportation network.
 
-## Metric 3: Number of households with no access to hospital
+## Metric 3
+**Number of households with no access to hospital**
+
 The number of households who lost its access to its associated hospital.
 Access is lost when any of the following conditions hold:
 
@@ -27,7 +34,9 @@ Access is lost when any of the following conditions hold:
 * the associated hospital is inaccessible via transportation network
 * the associated hospital has no electricity
 
-## Metric 4: Number of individuals with no access to hospital
+## Metric 4
+**Number of individuals with no access to hospital**
+
 This metric is very similar to metric 3 except individual-hospital association
 is used. In this metric, individual-hospital association is built upon household-hospital association.
 An individual is said to lost his/her access to hospital when any of the conditions hold:
@@ -36,14 +45,19 @@ An individual is said to lost his/her access to hospital when any of the conditi
 * the associated hospital is inaccessible via transportation network
 * the associated hospital has no electricity
 
-## Metric 5: Number of households displaced
+## Metric 5
+**Number of households displaced**
 It is direct result of building damage state. If a building is damaged, then the households in it are also
 damaged.
 
-## Metric 6: Number of homeless individuals
+## Metric 6 
+**Number of homeless individuals**
+
 It is derived from metric 5.
 
-## Metric 7: Population displacement
+## Metric 7
+**Population displacement**
+
 An individual is assumed to be displaced when any of the following condition holds:
 
 * the associated household is damaged
@@ -51,19 +65,22 @@ An individual is assumed to be displaced when any of the following condition hol
 * the individual can not reach to workplace, school, or associated hospital via transportation network
 * the individual's workplace, school, or associated hospital has no electricity
 
-## Metric 8: Casualty
+## Metric 8
+**Casualty**
+
 This metric is calculated on building-level context meaning that it is directly
 related to the damage state of each building and the number of residents in that
 building. 
 
-# Remarks
-## Average Impact Metrics in Monte-Carlo Simulations
+## Metrics under stochastic nature
 When the hazard scenario is run with different random realizations such as landslide calculations,
 then the impact metrics are calculated by taking average of all simulations which lead to non-integer
 impact metrics.
 
-# Policy:
-## Policy 1: Land and tenure security program
+# Policies:
+
+**Policy 1: Land and tenure security program**
+
 When this policy applied, the code levels of the residential buildings are set to higher standards 
 which effectively reduces the damage states during hazard simulations. Since this policy only changes
 the code levels, the computing engine is required to run again whevener this policy is applied.
@@ -73,8 +90,8 @@ Flood damage curves, for instance, fall into this category. In such a case, we o
 height of buildings by addingt two storeys to work witk more suppressed damage curves.
 Please note that, the scope of this change is only a temporary one and is bound only to flood damage calculation. 
 
+**Policy 2: State-led upgrading/retrofitting of low-income/informal housing**
 
-## Policy 2: State-led upgrading/retrofitting of low-income/informal housing
 When applied, this policy increase the code level of the buildings located in low income A and B zones.
 This effectively reduces the damage states, and hence several impact metrics, starting from building-level
 metrics. 
@@ -83,77 +100,95 @@ Similar to policy 1, if the code level is not used in damage assessment other fe
 to increase the stability of the structure. For instance, for flood calculations, the height of the structures
 are increased by 2 storeys.
 
-## Policy 3: Robust investment in WASH (water, sanitation and hygiene) and flood-control infrastructure 
+**Policy 3: Robust investment in WASH (water, sanitation and hygiene) and flood-control infrastructure**
+
 When applied the expected outcome is exposure and Social Vulnerability reduction - decreased diseases, 
 casualties and other losses and damages in the event of floods due to better water and sewage management. 
 
 Since the effect of this policy is very dramatic, 6 storeys are added.
 
-## Policy 4: Investments in road networks and public spaces through conventional paving
+**Policy 4: Investments in road networks and public spaces through conventional paving**
+
 Expected outcome: Exposure reduction - better mobility and more escape routes during hazard events. 
 Since the transportation network analysis is not done yet, we choose to improve the special
 facilities to mimic the stability of road networks.  In other works for flood hazard type, we decrese 
 the damage curve value for special facilities by increasing the height of the structures.
 
-## Policy 5: Shelter Law - All low-income and informal settlements should have physical and free access to community centres and shelters
+**Policy 5: Shelter Law - All low-income and informal settlements should have physical and free access to community centres and shelters**
+
 Expected outcome: Social Vulnerability reduction - reducing the effects of displacement and other issues such as food insecurity. 
 Concerns: Implementation/Enforcement – evidence that some shelters remain unfunded or little effective despite their physical existence 
 In implementation, we filter residential buildings in low income regions, and slightly increase the height levels.
 
-## Policy 6: Funding community-based networks in low-income areas (holistic approaches)
+**Policy 6: Funding community-based networks in low-income areas (holistic approaches)**
+
 Expected outcome: Social Vulnerability reduction - meeting diverse emergency needs
 Concerns: Implementation/Enforcement – funds could not be available as soon as hazards hit, decreasing their effectivity. Not certain how groups would allocate funding. 
 Implementation: filter non 
 In implementation, we filter commercial buildings in low income regions, and slightly increase the height levels.
 
-## Policy 7: Urban farming programs 
+**Policy 7: Urban farming programs**
+
 Expected outcome: Exposure Reduction - reserve of % of land to urban farming (by residents) in hazard-prone areas. Social Vulnerability reduction due to improved food security. 
 Concerns: Equity – who would benefit from policy in practice and have access to produce
 
 In implementating this policy, we change the occupancy type of 30% of the residulual buildings
 into agriculture. So the damage curves for the agricultural areas is much lower than residental types.
 
-## Policy 8: Emergency cash transfers to vulnerable households
+**Policy 8: Emergency cash transfers to vulnerable households**
+
 Expected outcome: Social Vulnerability reduction - strengthening of economic capacity. 
 Concerns: Implementation/Enforcement – funds could not be available as soon as hazards hit, decreasing their effectivity. Equity – ‘invisible residents’ (e.g., migrants) would lose benefit. 
 Implementation: damage curves of non-special buildings are suppressed.
 
-## Policy 9: Waste collection and rivers cleaning program 
+**Policy 9: Waste collection and rivers cleaning program**
+
 Expected outcome: Social Vulnerability reduction – reduced risk of diseases and other negative effects of waste mixed with water runoff
 Concerns: Implementation/Enforcement – policy could take a long time to generate meaningful results. Not clear if effective in the immediate aftermath of a flood
 Implementation: damage curves of every structure in the visioning scenarios are moderately suppressed.
 
-## Policy 10: Enforcement of environmental protection zones
+**Policy 10: Enforcement of environmental protection zones**
+
 Expected outcome: Reduced exposure in hazard-prone or environmentally sensitive areas
 Concerns: Equity – increased land prices or displacement of informal settlers in environmentally sensitive areas
 Implementation: some random subset of buildings are assigned as agriculture mimiching to create protected zones.
 
-## Policy 11: DRR-oriented zoning and urban transformation (Istanbul)
+**Policy 11: DRR-oriented zoning and urban transformation (Istanbul)**
+
 Change the exposure taxonomy strings to one higher step (for 50%)
 
-## Policy 12: Increased monitoring and supervision on new constructions in terms of disaster-resilience (Istanbul)
+**Policy 12: Increased monitoring and supervision on new constructions in terms of disaster-resilience (Istanbul)**
+
 Change the exposure taxonomy strings to one higher step (for 50%)
 
-## Policy 13: Taking social equality into consideration in the making of urbanisation and DRR policies (Istanbul)
+**Policy 13: Taking social equality into consideration in the making of urbanisation and DRR policies (Istanbul)**
+
 Increase impact threshold "one level" for impact 2,3,4,5 and 7 in low-income households
 
-## Policy 14: Establishing financial supports to incentivise the public, which can be referred to as "policy financing" (Istanbul)
+**Policy 14: Establishing financial supports to incentivise the public, which can be referred to as "policy financing" (Istanbul)**
+
 Change the exposure taxonomy strings to one higher step (for 10%)
 
-## Policy 15: Awareness raising on disasters and disaster risk reduction (Istanbul)
+**Policy 15: Awareness raising on disasters and disaster risk reduction (Istanbul)**
+
 Change the exposure taxonomy strings to one higher step (for 10%)
 
-## Policy 16: Strengthening of Büyükçekmece bridge against earthquake and tsunami risks (IStanbul)
+**Policy 16: Strengthening of Büyükçekmece bridge against earthquake and tsunami risks (IStanbul)**
+
 Make the hospitals all HC
 
-## Policy 17: Strengthening of public buildings (especially schools) against earthquake (Istanbul)
+**Policy 17: Strengthening of public buildings (especially schools) against earthquake (Istanbul)**
+
 All schools and hospitasl HC
 
-## Policy 18: Increased financial assistance for people whose apartments are under urban transformation
+**Policy 18: Increased financial assistance for people whose apartments are under urban transformation**
+
 Change the exposure taxonomy strings to one higher step (for 50% of the buildings in low-income buildings)
 
-## Policy 19: Increased monitoring and supervision of building stock
+**Policy 19: Increased monitoring and supervision of building stock**
+
 Change the exposure taxonomy strings to one higher step (for 50%)
 
-## Policy 20: Improvement of infrastructure
+**Policy 20: Improvement of infrastructure**
+
 Change the exposure taxonomy strings to one higher step (for 10%)
