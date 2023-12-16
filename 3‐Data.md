@@ -18,7 +18,12 @@ can become very large. In those cases, the size of the GeoJSON files will be ver
 a text file and there will be redundant information. It is possible to compress a GeoJSON but a better 
 approach is to use GeoTIFF files. GeoTIFF is useful because it is a raster file and moreover geo-spatial
 context is already built-in in the format. Additionally GeoTIFF files are lot smaller than GeoJSON files.
-Please note that GeoTIFF is only advised to represent intensity measures on a mesh grid. 
+Please note that GeoTIFF is only advised to represent intensity measures on a mesh grid. If there are multiple
+intensity measure need to be presented, then a multi-band GeoTIFF can be used. A good example for such a scenario
+is to work with multiple spectral accelerations with different periods in earthquake damage assessment. PGA can be stored
+in the first band, SA with 0.1 second period can be stored in the second band and so on. The important
+thing is that the descriptions of the bands should be stored in the GeoTIFF so that the webapp can understand 
+the mapping.
 
 **Multi-band GeoTIFF**
 GeoTIFF format also supports multiple bands which becomes handy when we want to store multiple
