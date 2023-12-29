@@ -45,6 +45,14 @@ mentioned, all geo-spatial layers have WGS 84 coordinate reference system with E
 * power edges
 
 # Exposure
+## Landuse
+
+|areas |luf|densitycap|zoneid|floorarear|setback|avgincome|population|
+|------|---|----------|------|----------|-------|---------|----------|
+|92.735| 	Barren Land 	|0.0 	|1 	|0.0 	|0.0 	|None 	|0 |
+|3350.7| 	Bush 	        |0.0 	|2 	|0.0 	|0.0 	|None 	|0 |
+|998.704| 	Grass 	        |0.0 	|4 	|0.0 	|0.0 	|None 	|0 |
+
 ## Building
 The building layer of the exposure is presented by a tabular data attached with the geometry of the buildings.
 
