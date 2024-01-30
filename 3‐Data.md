@@ -105,6 +105,44 @@ where
 * **eduattstat** is the education level
 * **indivfacid** is the facility (school or workspace) that the individual is associated with
 
+## Road Nodes/Edges
+Transportation network is represented by a set of nodes and edges which collectively forms a graph. While the roads are represented by edges of the graph, the nodes define the junction points of the roads. Both nodes and edges are represented by geo-spatial tabular data. The nodes are simply points on the map with unique identifiers denotes by **node_id**. An example is given below:
+
+
+|node_id|geometry|
+|-------|--------|
+|296303961|POINT (82.7549479 27.8393877)|
+|8396494961|POINT (82.7617764 27.8398332)|
+|3353006532|POINT (82.9387728 27.8514946)|
+
+where **node_id** is a unique identifier which is usually a some integer value, though it can be a string as long as the uniqueness is satisfied. The **node_id** attribute is usually populated with OpenStreetMap identifiers. If this is the case, one can query the nodes from OpenStreetMap APIs. For instance, the details about the first node (296303961) can be obtained from https://www.openstreetmap.org/node/296303961 
+
+When it comes to edges of the road network, we need to use more attributes to describe the path from the nodes and meta-data of the physical structures defined by the edge. An example set of edges is given below:
+
+|edge_id|from_node|to_node|length|bridge_type|geometry|
+|-------|---------|-------|------|------|-----------|--------|
+|904081112|296303961|8396494961|127.163|null|LINESTRING (82.7549479 27.8393877, ..., 82.7617764 27.8398332)|
+|123      |8396494961|3353006532|557.595|HWB2|LINESTRING (82.7617764 27.8398332, ..., 82.9387728 27.8514946)|
+
+
+where
+* **edge_id** is a unique identifier for the corresponding road joining two nodes. Similar to nodes, OpenStreetMap database is often used to denote the existing roads/edges. In this case, one can query the edge (in OpenStreetMap nomenclature it is a way). For instance for more information about the first edge one can visit https://www.openstreetmap.org/way/904081112. For the second edge, edge_id does not come from OpenStreetMap database, but this is ok as long as the uniquenes of edges are maintained. 
+* **from_node** and **to_node** describe the endpoint nodes of the corresponding edge. These two attributes constructs the relation between nodes and edges. As such, from/to nodes should already be defined in the nodes table.
+* **length** is an optional attribute to define the length of the edge. Currently this is an optional attribute and not used on the calculations. 
+* **bridge_type** defines the structural type of the bridge if the corresponding edge is a bridge. If not, then the attribute is set to null. The users are free to use any string to define the bridge types as long as they match to the vulnerability string in the road fragility table (an example is given below) 
+* **geometry** is a linestring joining **from_node** and **to_node**. Currenly only the information that the linestring joins two nodes is used in connectivity analysis. The exact shape of the linestring does not play a role in the computations.
+
+### Road Fragility Table
+
+|vuln_string|med_slight|med_moderate|med_extensive|med_complete|dispersion|
+|-----------|----------|------------|-------------|------------|----------|
+|HWB1	|0.40	|0.50	|0.70	|0.90	|0.6	 	 	 
+|HWB2	|0.60	|0.90	|1.10	|1.70	|0.6	 	 	 
+|HWB3	|0.80	|1.00	|1.20	|1.70	|0.6	 	
+
+**vuln_string** must match **bridge_type** attribute of road edges. 	 
+
+
 ## Power Nodes/Edges
 node_id|pwr_plant|n_bldgs|fl_vuln|eq_frgl  |ls_frgl|ls_susceptibility|fl_water_depth|geometry|
 |-------|---------|-------|-------|--------|--------|-----------------|---------|----|
