@@ -119,8 +119,9 @@ where **node_id** is a unique identifier which is usually a some integer value, 
 
 When it comes to edges of the road network, we need to use more attributes to describe the path from the nodes and meta-data of the physical structures defined by the edge. An example set of edges is given below:
 
+
 |edge_id|from_node|to_node|length|bridge_type|geometry|
-|-------|---------|-------|------|------|-----------|--------|
+|-------|---------|-------|------|------|-----------|
 |904081112|296303961|8396494961|127.163|null|LINESTRING (82.7549479 27.8393877, ..., 82.7617764 27.8398332)|
 |123      |8396494961|3353006532|557.595|HWB2|LINESTRING (82.7617764 27.8398332, ..., 82.9387728 27.8514946)|
 
