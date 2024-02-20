@@ -1,6 +1,8 @@
 # Data Structures
 Tomorrow's Cities Decision Support Environment (TCDSE) is capable of conducting different hazard scenarios on different infrastructures, hence it needs to use several layers with different data input/output formats.
 
+Sample Dataset: [tcdse_sample_data.zip](https://drive.google.com/file/d/1HthdwrK0snqVUk0T_j2tHtLJoIyLFdKu/view?usp=drive_link)
+
 ## Storage Formats
 **Tabular**
 If the data does not contain geo-spatial information, then spreadsheet formats such as
