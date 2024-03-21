@@ -31,6 +31,9 @@ Trigger level selection becomes active when the user selects "landuse" hazard ty
 There are three pre-defined levels: minor, moderate, and severe. The fragility data 
 should contain a column for each category.
 
+![landslide_logic](https://github.com/TomorrowsCities/tomorrowscities/assets/2515171/9536120d-3bd0-40b0-8bf4-1ed614bd5ed3)
+
+
 ## Algorithm
 The algorithm starts with geo-spatial merge of susceptibility map and the building layer. 
 For this purpose, **sjoin_nearest** function of GeoPandas is used. As a result of 
