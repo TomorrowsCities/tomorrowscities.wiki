@@ -292,13 +292,6 @@ roads | low | 0.0625 | 0.125 | 0.25 | any edge in road network
 roads | medium | 0.125 | 0.25 | 0.5 | any edge in road network
 roads | high | 0.25 | 0.5 | 1 | any edge in road network
 
-
-
-</body>
-
-</html>
-
-
 where 
 * **expstr** is the taxonomy strings of the buildings. For buildings, we only use material type and code level whereas for the power and road structures, it can be anything as long as they match exposure.
 * **susceptibility** is a categorical variable that can take values of 'low', 'medium', or 'high'. These values should match the ones in the susceptibility map. 
