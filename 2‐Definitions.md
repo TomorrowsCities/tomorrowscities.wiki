@@ -51,14 +51,15 @@ It is derived from metric 5.
 
 **Metric 7: Population displacement**
 
-An individual is assumed to be displaced when any of the following condition holds:
+An individual is assumed to be displaced when any of the following conditions hold:
 
-* the associated household is damaged
-* the individual's workplace, school, or associated hospital is damaged
-* the individual can not reach to workplace, school, or associated hospital via transportation network
-* the individual's workplace, school, or associated hospital has no electricity
+At least X of the following assets either suffer direct damage, cannot be reached via the transportation network (applies to all except residential buildings), or have no electricity:
 
-** Metric 8: Casualty**
+* the individual's residence, workplace, school, or associated hospital
+
+where X is the population displacement consensus parameter which can be adjusted in the settings with a default value of 2.
+
+**Metric 8: Casualty**
 
 This metric is calculated on building-level context meaning that it is directly
 related to the damage state of each building and the number of residents in that
