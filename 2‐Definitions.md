@@ -57,7 +57,30 @@ At least X of the following assets either suffer direct damage, cannot be reache
 
 * the individual's residence, workplace, school, or associated hospital
 
-where X is the population displacement consensus parameter which can be adjusted in the settings with a default value of 2.
+where X is the population displacement consensus parameter which can be adjusted in the settings with a default value of 2. 
+
+To get a better understanding of the metric definition, let's provide a few example scenarios:
+
+**Scenario 1 [consensus parameter:2]**
+Let's suppose we have executed building + road + power network together and the following individual is not associated with school or workplace. The individual's household is damaged and lost power due to hazard. Household's associated hospital is damaged and not reachable from the individual's building. Hospital has also lost power. To decide the population displacement, we analyze the situation under three separate categories: direct impact, inaccessibility and power loss. In each category, we count the number of failures. Under the direct impact category, failure means "damaged" whereas in the second category it refers to inaccessibility. In the third one, it refers to power lost.
+If the number of failures is larger than equal to consensus parameter (which we select 2 in this scenario), we reach a consensus. If in any category, a consensus is achieved, then we assume the individual is displaced.
+
+| Category                    | Household  | Hospital     | School | Workplace             | failure count | Consensus Achieved |
+|-----------------------------|------------|--------------|--------|-----------------------|---------------|--------------------|
+| 1) Direct Impact            |   damaged  |    damaged   |   NA   |           NA          |       2       |        Yes         |
+| 2) Inaccessibility via Road |     NA     | inaccessible |   NA   |           NA          |       1       |         No         |
+| 3) Electrical Power Loss    | lost power |   has power  |   NA   |           NA          |       1       |         No         |
+|                             |            |              |        |                       |Displacement Decision |      displaced     |
+
+**Scenario 2 [consensus parameter:3]**
+This time, we only use building exposure and set the consensus parameter as 3. Suppose both household and hospital is damaged. Since we don't use road and power network exposure those categories are not used in the metric. Moreover since the consensus parameter is 3, even if the individual's household and hospital is damaged, then the individual is not assumed to be displaced. Therefore, it is advised to choose the consensus parameter carefully by considering the exposure types used in the analysis.
+
+| Category                    | Household  | Hospital     | School | Workplace             | failure count | Consensus Achieved |
+|-----------------------------|------------|--------------|--------|-----------------------|---------------|--------------------|
+| 1) Direct Impact            |   damaged  |    damaged   |   NA   |           NA          |       2       |         No          |
+| 2) Inaccessibility via Road |     NA     |       NA     |   NA   |           NA          |       0       |         No         |
+| 3) Electrical Power Loss    |     NA     |       NA     |   NA   |           NA          |       0       |         No         |
+|                             |            |              |        |                       |Displacement Decision |   not-displaced     |
 
 **Metric 8: Casualty**
 
