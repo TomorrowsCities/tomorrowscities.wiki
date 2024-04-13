@@ -180,4 +180,7 @@ hospital access even though it may reach other hospitals via intact bridges.
 * In setting intensity measure to roads, one can apply nearest neighbor calculation. If a road or a bridge is very long, then there will be many intensity measures getting close to the road. Let's say, the nearest water level intensity measure is 0.1 meter with a distance of 0.5 m) however there is 6 meter water level with a distance of 1 m on some other part of the road. In this case, 
 * Since the roads can work in opposite directions, nx.DiGraph is used to represent the topology.
 
+# Power Network Analysis
 
+## Remarks:
+* If a multi-band earthquake intensity map is used for earthquake analysis, only the "PGA" band is used to calculate the damage states of the power nodes.
