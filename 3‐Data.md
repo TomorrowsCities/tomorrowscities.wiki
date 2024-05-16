@@ -296,3 +296,8 @@ where
 * **expstr** is the taxonomy strings of the buildings. For buildings, we only use material type and code level whereas for the power and road structures, it can be anything as long as they match exposure.
 * **susceptibility** is a categorical variable that can take values of 'low', 'medium', or 'high'. These values should match the ones in the susceptibility map. 
 * **minor**, **moderate**, and **severe** columns represent the trigger levels for each of which collapse probabilities are provided. For instance, when the rainfall is 'moderate', a building with 'Adb+HC+10s+Edu' taxonomy located in a 'low' susceptibility zone has a collapse probability of 2%.
+
+## Displaying Data
+There are two components in the webapp to visualize the uploaded data (1) map and (2) dataframe displayer. Any imported data is displayed on the layer displayer component, by default. If the data also contains a geo-spatial information in the geometry column, then the data is further displayed on the map. The following diagram summarizes how the data is displayed on the webapp platform.
+
+![filters drawio](https://github.com/TomorrowsCities/tomorrowscities/assets/2515171/c7c8e5ba-00fb-4f23-9856-f2c355f593dd)
