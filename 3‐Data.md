@@ -47,7 +47,7 @@ mentioned, all geo-spatial layers have WGS 84 coordinate reference system with E
 * power edges
 
 # Exposure
-## Landuse
+## Land Use
 
 |areas |luf|densitycap|zoneid|floorarear|setback|avgincome|population|
 |------|---|----------|------|----------|-------|---------|----------|
@@ -70,7 +70,7 @@ where
 * **nhouse (integer)** is the number of household in that building.
 * **residents (integer)** stores the number of individual live in the building.
 * **expstr (string)** is the taxonomy of the building.
-* **fptarea (float)** is the footprint area.
+* **fptarea (float)** is the footprint area of the building.
 
 ## Household
 Households are defined in a tabular format whose attributes are shown below:
@@ -104,7 +104,7 @@ where
 * **gender** is a categorical variable for gender: 1: male, 2:female
 * **age** is the age category
 * **head** is a binary feature indicating that the individual is the head of the household
-* **eduattstat** is the education level
+* **eduattstat** is the education latest education level that is attained by the individual
 * **indivfacid** is the facility (school or workspace) that the individual is associated with
 
 ## Road Nodes/Edges
