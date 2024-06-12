@@ -27,6 +27,8 @@ Hydrometeorological hazards are of atmospheric, hydrological or oceanographic or
 
 Technological hazards originate from technological or industrial conditions, dangerous procedures, infrastructure failures or specific human activities. Examples include industrial pollution, nuclear radiation, toxic wastes, dam failures, transport accidents, factory explosions, fires and chemical spills. Technological hazards also may arise directly as a result of the impacts of a natural hazard event.
 
+In web-app, as of now, earthquake and flood hazards are considered in impact computation.
+
 # Vulnerability
 The conditions determined by physical, social, economic and environmental factors or processes which increase the susceptibility of an individual, a community, assets or systems to the impacts of hazards.
 
