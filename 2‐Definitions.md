@@ -117,7 +117,7 @@ When the hazard scenario is run with different random realizations such as lands
 then the impact metrics are calculated by taking average of all simulations which lead to non-integer
 impact metrics.
 
-# Policies:
+## Policies:
 
 **Policy 1: Land and tenure security program**
 
