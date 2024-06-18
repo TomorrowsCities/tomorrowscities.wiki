@@ -1,5 +1,5 @@
 Definitions on exposure, hazard and vulnerability are gathered from UNDRR Terminology, and modified based on their use in WebApp.
-# Exposure
+## Exposure
 The situation of people, infrastructure, housing, production capacities and other tangible human assets located in hazard-prone areas.
 
 In WebApp, we model exposure both physical and social elements at risk. Physical elements are the buildings, road networks and power networks. Social elements are households and individuals. One unique aspect of the exposure model in web-app, is the modelling of the relation of social assets with physical assets. By that, we are able to model, which individual is using which building, which workplace, and/or which school (if applicable).
