@@ -112,10 +112,8 @@ This metric is calculated on building-level context meaning that it is directly
 related to the damage state of each building and the number of residents in that
 building. 
 
-## Metrics under Monte-Carlo
-When the hazard scenario is run with different random realizations such as landslide calculations,
-then the impact metrics are calculated by taking average of all simulations which lead to non-integer
-impact metrics.
+## Accounting for uncertainty in impact metric calculations
+Uncertainty is not currently considered in the impact metric calculation process. In the case of fragility models, the damage state selected is the most common for the hazard intensity measure value. In the case of vulnerability models, mean impacts associated with the hazard intensity measure value are used. 
 
 ## Policies:
 
