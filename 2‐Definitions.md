@@ -1,3 +1,5 @@
+The webapp computes impact for a time t in the future on the basis of the traditional components that comprise risk: exposure, hazard, and vulnerability. Note that, within the context of the TCDSE, exposure corresponds to the “Urban Scenarios” module, hazard corresponds to the “Multi-Hazard Modelling” module, and vulnerability corresponds to the “Physical Infrastructure Impact” and “Social Impact” modules.
+
 Definitions on exposure, hazard and vulnerability are gathered from UNDRR Terminology, and modified based on their use in WebApp.
 ## Exposure
 The situation of people, infrastructure, housing, production capacities and other tangible human assets located in hazard-prone areas.
@@ -13,8 +15,6 @@ Multi-hazard means (1) the selection of multiple major hazards that the country 
 
 Hazards include (as mentioned in the Sendai Framework for Disaster Risk Reduction 2015-2030, and listed in alphabetical order) biological, environmental, geological, hydrometeorological and technological processes and phenomena.
 
-Environmental hazards may include chemical, natural and biological hazards. They can be created by environmental degradation or physical or chemical pollution in the air, water and soil. However, many of the processes and phenomena that fall into this category may be termed drivers of hazard and risk rather than hazards in themselves, such as soil degradation, deforestation, loss of biodiversity, salinization and sea-level rise.
-
 Geological or geophysical hazards originate from internal earth processes. Examples are earthquakes, volcanic activity and emissions, and related geophysical processes such as mass movements, landslides, rockslides, surface collapses and debris or mud flows. Hydrometeorological factors are important contributors to some of these processes. Tsunamis are difficult to categorize: although they are triggered by undersea earthquakes and other geological events, they essentially become an oceanic process that is manifested as a coastal water-related hazard.
 
 Hydrometeorological hazards are of atmospheric, hydrological or oceanographic origin. Examples are tropical cyclones (also known as typhoons and hurricanes); floods, including flash floods; drought; heatwaves and cold spells; and coastal storm surges. Hydrometeorological conditions may also be a factor in other hazards such as landslides, wildland fires, locust plagues, epidemics and in the transport and dispersal of toxic substances and volcanic eruption material.
@@ -23,6 +23,7 @@ In WebApp, as of now, earthquake and flood hazards are considered in impact comp
 
 ## Vulnerability
 The conditions determined by physical, social, economic and environmental factors or processes which increase the susceptibility of an individual, a community, assets or systems to the impacts of hazards.
+The vulnerability of physical assets is represented in the webapp in the form of physical impact models. These models cover various types, depending on the hazard type being examined: (1) fragility models, which quantify the probability of various damage types given a prescribed level of a (set of) hazard intensity measure(s); (2) vulnerability models, which quantify the probability of impact given a prescribed level of a (set of) hazard intensity measure(s); and (3) damage-to-impact models, which quantify the probability of impact conditional on damage. Interested readers are referred to [insert reference] for more information. Social vulnerability is not currently explicitly represented, though the computed impact metrics (see below) can be disaggregated on the basis of pertinent household/individual characteristics to reveal socioeconomic disparities.  
 
 ## Metrics 
 
@@ -190,44 +191,5 @@ Implementation: damage curves of every structure in the visioning scenarios are 
 
 Expected outcome: Reduced exposure in hazard-prone or environmentally sensitive areas
 Concerns: Equity – increased land prices or displacement of informal settlers in environmentally sensitive areas
-Implementation: some random subset of buildings are assigned as agriculture mimiching to create protected zones.
+Implementation: some random subset of buildings are assigned as agriculture mimicking to create protected zones.
 
-**Policy 11: DRR-oriented zoning and urban transformation (Istanbul)**
-
-Change the exposure taxonomy strings to one higher step (for 50%)
-
-**Policy 12: Increased monitoring and supervision on new constructions in terms of disaster-resilience (Istanbul)**
-
-Change the exposure taxonomy strings to one higher step (for 50%)
-
-**Policy 13: Taking social equality into consideration in the making of urbanisation and DRR policies (Istanbul)**
-
-Increase impact threshold "one level" for impact 2,3,4,5 and 7 in low-income households
-
-**Policy 14: Establishing financial supports to incentivise the public, which can be referred to as "policy financing" (Istanbul)**
-
-Change the exposure taxonomy strings to one higher step (for 10%)
-
-**Policy 15: Awareness raising on disasters and disaster risk reduction (Istanbul)**
-
-Change the exposure taxonomy strings to one higher step (for 10%)
-
-**Policy 16: Strengthening of Büyükçekmece bridge against earthquake and tsunami risks (IStanbul)**
-
-Make the hospitals all HC
-
-**Policy 17: Strengthening of public buildings (especially schools) against earthquake (Istanbul)**
-
-All schools and hospitasl HC
-
-**Policy 18: Increased financial assistance for people whose apartments are under urban transformation**
-
-Change the exposure taxonomy strings to one higher step (for 50% of the buildings in low-income buildings)
-
-**Policy 19: Increased monitoring and supervision of building stock**
-
-Change the exposure taxonomy strings to one higher step (for 50%)
-
-**Policy 20: Improvement of infrastructure**
-
-Change the exposure taxonomy strings to one higher step (for 10%)
