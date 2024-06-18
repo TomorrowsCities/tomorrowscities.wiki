@@ -17,7 +17,7 @@ WebApp stands for “Tomorrow’s Cities Decision Support Environment Web Applic
 
 
 # Who Can Benefit?
-* Urban Planners: Develop more effective urban plans by understanding potential impacts in advance.
-* Researchers: Conduct detailed studies on disaster impacts and mitigation strategies using reliable simulation data.
-* Government Agencies: Enhance disaster preparedness and resource allocation with precise impact assessments.
-* NGOs and Humanitarian Organizations: Plan and coordinate relief efforts more efficiently with accurate impact data.
+1. Urban Planners: Develop more effective urban plans by understanding potential impacts in advance.
+2. Researchers: Conduct detailed studies on disaster impacts and mitigation strategies using reliable simulation data.
+3. Government Agencies: Enhance disaster preparedness and resource allocation with precise impact assessments.
+4. NGOs and Humanitarian Organizations: Plan and coordinate relief efforts more efficiently with accurate impact data.
