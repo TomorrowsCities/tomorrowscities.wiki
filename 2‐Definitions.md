@@ -4,7 +4,7 @@ The situation of people, infrastructure, housing, production capacities and othe
 
 In WebApp, we model exposure both physical and social elements at risk. Physical elements are the buildings, road networks and power networks. Social elements are households and individuals. One unique aspect of the exposure model in web-app, is the modelling of the relation of social assets with physical assets. By that, we are able to model, which individual is using which building, which workplace, and/or which school (if applicable).
 
-# Hazard
+## Hazard
 A process, phenomenon or human activity that may cause loss of life, injury or other health impacts, property damage, social and economic disruption or environmental degradation.
 
 Hazards may be single, sequential or combined in their origin and effects. Each hazard is characterized by its location, intensity or magnitude, frequency and probability. Biological hazards are also defined by their infectiousness or toxicity, or other characteristics of the pathogen such as dose-response, incubation period, case fatality rate and estimation of the pathogen for transmission.
@@ -21,12 +21,12 @@ Hydrometeorological hazards are of atmospheric, hydrological or oceanographic or
 
 In WebApp, as of now, earthquake and flood hazards are considered in impact computation.
 
-# Vulnerability
+## Vulnerability
 The conditions determined by physical, social, economic and environmental factors or processes which increase the susceptibility of an individual, a community, assets or systems to the impacts of hazards.
 
-# Metrics 
+## Metrics 
 
-**Metric 1: Number of workers unemployed**
+### Metric 1: Number of workers unemployed**
 
 It denotes the number of invidivuals who lost their jobs based on any of the following conditions:
 
@@ -35,7 +35,7 @@ It denotes the number of invidivuals who lost their jobs based on any of the fol
 * the associated workplace can not be reached from the building that the individual lives in via
 transportation network.
 
-**Metric 2: Number of children with no access to education**
+### Metric 2: Number of children with no access to education**
 
 Similar to the first metrics but individual here refers to individuals associated with a school.
 This metric takes place when any of the following conditions holds:
@@ -45,7 +45,7 @@ This metric takes place when any of the following conditions holds:
 * the school can not be reached from the building that the individual lives in via
 transportation network.
 
-**Metric 3: Number of households with no access to hospital**
+### Metric 3: Number of households with no access to hospital**
 
 The number of households who lost its access to its associated hospital.
 Access is lost when any of the following conditions hold:
@@ -54,7 +54,7 @@ Access is lost when any of the following conditions hold:
 * the associated hospital is inaccessible via transportation network
 * the associated hospital has no electricity
 
-**Metric 4: Number of individuals with no access to hospital**
+### Metric 4: Number of individuals with no access to hospital**
 
 This metric is very similar to metric 3 except individual-hospital association
 is used. In this metric, individual-hospital association is built upon household-hospital association.
@@ -64,15 +64,15 @@ An individual is said to lost his/her access to hospital when any of the conditi
 * the associated hospital is inaccessible via transportation network
 * the associated hospital has no electricity
 
-**Metric 5: Number of households displaced**
+### Metric 5: Number of households displaced**
 It is direct result of building damage state. If a building is damaged, then the households in it are also
 damaged.
 
-**Metric 6: Number of homeless individuals**
+### Metric 6: Number of homeless individuals**
 
 It is derived from metric 5.
 
-**Metric 7: Population displacement**
+### Metric 7: Population displacement**
 
 An individual is assumed to be displaced when any of the following conditions hold:
 
