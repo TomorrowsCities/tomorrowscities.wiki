@@ -13,15 +13,11 @@ Multi-hazard means (1) the selection of multiple major hazards that the country 
 
 Hazards include (as mentioned in the Sendai Framework for Disaster Risk Reduction 2015-2030, and listed in alphabetical order) biological, environmental, geological, hydrometeorological and technological processes and phenomena.
 
-Biological hazards are of organic origin or conveyed by biological vectors, including pathogenic microorganisms, toxins and bioactive substances. Examples are bacteria, viruses or parasites, as well as venomous wildlife and insects, poisonous plants and mosquitoes carrying disease-causing agents.
-
 Environmental hazards may include chemical, natural and biological hazards. They can be created by environmental degradation or physical or chemical pollution in the air, water and soil. However, many of the processes and phenomena that fall into this category may be termed drivers of hazard and risk rather than hazards in themselves, such as soil degradation, deforestation, loss of biodiversity, salinization and sea-level rise.
 
 Geological or geophysical hazards originate from internal earth processes. Examples are earthquakes, volcanic activity and emissions, and related geophysical processes such as mass movements, landslides, rockslides, surface collapses and debris or mud flows. Hydrometeorological factors are important contributors to some of these processes. Tsunamis are difficult to categorize: although they are triggered by undersea earthquakes and other geological events, they essentially become an oceanic process that is manifested as a coastal water-related hazard.
 
 Hydrometeorological hazards are of atmospheric, hydrological or oceanographic origin. Examples are tropical cyclones (also known as typhoons and hurricanes); floods, including flash floods; drought; heatwaves and cold spells; and coastal storm surges. Hydrometeorological conditions may also be a factor in other hazards such as landslides, wildland fires, locust plagues, epidemics and in the transport and dispersal of toxic substances and volcanic eruption material.
-
-Technological hazards originate from technological or industrial conditions, dangerous procedures, infrastructure failures or specific human activities. Examples include industrial pollution, nuclear radiation, toxic wastes, dam failures, transport accidents, factory explosions, fires and chemical spills. Technological hazards also may arise directly as a result of the impacts of a natural hazard event.
 
 In WebApp, as of now, earthquake and flood hazards are considered in impact computation.
 
