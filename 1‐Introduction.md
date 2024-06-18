@@ -1,6 +1,6 @@
 Welcome to TCDSE-WebApp (shortly WebApp hereafter), a comprehensive tool for disaster impact computation. Designed to assist researchers, risk-modelers, urban planners, and decision-makers, WebApp provides a robust platform to analyze and predict the potential impacts of disasters based on user-provided exposure, hazard, and vulnerability data. 
 
-# What is WebApp?
+# What is WebApp?#
 WebApp stands for “Tomorrow’s Cities Decision Support Environment Web Application." WebApp leverages state-of-the-art algorithms and data processing techniques to offer detailed insights into the possible consequences of natural hazards (earthquakes and floods as of now). Whether it's assessing the impact of earthquakes or floods, WebApp equips users with the information needed to make informed decisions and develop effective mitigation strategies.
 
 # Key Features
