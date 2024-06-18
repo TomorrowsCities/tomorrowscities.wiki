@@ -119,24 +119,19 @@ Uncertainty is not currently considered in the impact metric calculation process
 
 **Policy 1: Land and tenure security program**
 
-When this policy applied, the code levels of the residential buildings are set to higher standards 
-which effectively reduces the damage states during hazard simulations. Since this policy only changes
-the code levels, the computing engine is required to run again whevener this policy is applied.
+This policy modifies the vulnerability input for residential buildings, by:  
 
-There could be cases where the damage curves used to assess the vulnerability do not depend on code levels.
-Flood damage curves, for instance, fall into this category. In such a case, we opt to increase the
-height of buildings by addingt two storeys to work witk more suppressed damage curves.
-Please note that, the scope of this change is only a temporary one and is bound only to flood damage calculation. 
+Increasing the median values of earthquake fragility models by a user-defined proportion 
+
+Increasing the depth values in flood vulnerability curves by a user-defined amount 
 
 **Policy 2: State-led upgrading/retrofitting of low-income/informal housing**
 
-When applied, this policy increase the code level of the buildings located in low income A and B zones.
-This effectively reduces the damage states, and hence several impact metrics, starting from building-level
-metrics. 
+This policy modifies the vulnerability input for residential buildings in low-income polygons by:  
 
-Similar to policy 1, if the code level is not used in damage assessment other features are used 
-to increase the stability of the structure. For instance, for flood calculations, the height of the structures
-are increased by 2 storeys.
+Increasing the median values of earthquake fragility models by a user-defined proportion 
+
+Increasing the depth values in flood vulnerability curves by a user-defined amount  
 
 **Policy 3: Robust investment in WASH (water, sanitation and hygiene) and flood-control infrastructure**
 
