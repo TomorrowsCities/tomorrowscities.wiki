@@ -1,15 +1,11 @@
-Definitions on exposure, hazard and vulnerability are gathered from UNDRR Terminology, and modified based on their use in web-app.
+Definitions on exposure, hazard and vulnerability are gathered from UNDRR Terminology, and modified based on their use in WebApp.
 # Exposure
 The situation of people, infrastructure, housing, production capacities and other tangible human assets located in hazard-prone areas.
 
-Annotation: Measures of exposure can include the number of people or types of assets in an area. These can be combined with the specific vulnerability and capacity of the exposed elements to any particular hazard to estimate the quantitative risks associated with that hazard in the area of interest.
-
-In web-app, we model exposure both physical and social elements at risk. Physical elements are the buildings, road networks and power networks. Social elements are households and individuals. One unique aspect of the exposure model in web-app, is the modelling of the relation of social assets with physical assets. By that, we are able to model, which individual is using which building, which workplace, and/or which school (if applicable).
+In WebApp, we model exposure both physical and social elements at risk. Physical elements are the buildings, road networks and power networks. Social elements are households and individuals. One unique aspect of the exposure model in web-app, is the modelling of the relation of social assets with physical assets. By that, we are able to model, which individual is using which building, which workplace, and/or which school (if applicable).
 
 # Hazard
 A process, phenomenon or human activity that may cause loss of life, injury or other health impacts, property damage, social and economic disruption or environmental degradation.
-
-Annotations: Hazards may be natural, anthropogenic or socionatural in origin. Natural hazards are predominantly associated with natural processes and phenomena. Anthropogenic hazards, or human-induced hazards, are induced entirely or predominantly by human activities and choices. This term does not include the occurrence or risk of armed conflicts and other situations of social instability or tension which are subject to international humanitarian law and national legislation. Several hazards are socionatural, in that they are associated with a combination of natural and anthropogenic factors, including environmental degradation and climate change.
 
 Hazards may be single, sequential or combined in their origin and effects. Each hazard is characterized by its location, intensity or magnitude, frequency and probability. Biological hazards are also defined by their infectiousness or toxicity, or other characteristics of the pathogen such as dose-response, incubation period, case fatality rate and estimation of the pathogen for transmission.
 
@@ -27,7 +23,7 @@ Hydrometeorological hazards are of atmospheric, hydrological or oceanographic or
 
 Technological hazards originate from technological or industrial conditions, dangerous procedures, infrastructure failures or specific human activities. Examples include industrial pollution, nuclear radiation, toxic wastes, dam failures, transport accidents, factory explosions, fires and chemical spills. Technological hazards also may arise directly as a result of the impacts of a natural hazard event.
 
-In web-app, as of now, earthquake and flood hazards are considered in impact computation.
+In WebApp, as of now, earthquake and flood hazards are considered in impact computation.
 
 # Vulnerability
 The conditions determined by physical, social, economic and environmental factors or processes which increase the susceptibility of an individual, a community, assets or systems to the impacts of hazards.
