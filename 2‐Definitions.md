@@ -150,8 +150,8 @@ This policy is aimed to reduce displacement of the communities and ensure their 
 
 When applied, for the impact metrics of "access to schools", "unemployment" and "access to hospitals"; the component of residential building damage is disregarded and only the damage to schools, hospitals and transportation damages are considered.    
 
-**Policy 6: Funding community-based networks in low-income areas (holistic approaches)**
-
+**Policy 6: Funding community networks **
+This policy aims at fostering community networks to ensure the quality and safety of their 
 Expected outcome: Social Vulnerability reduction - meeting diverse emergency needs
 Concerns: Implementation/Enforcement – funds could not be available as soon as hazards hit, decreasing their effectivity. Not certain how groups would allocate funding. 
 Implementation: filter non 
