@@ -151,25 +151,11 @@ This policy is aimed to reduce displacement of the communities and ensure their 
 When applied, for the impact metrics of "access to schools", "unemployment" and "access to hospitals"; the component of residential building damage is disregarded and only the damage to schools, hospitals and transportation damages are considered.    
 
 **Policy 6: Funding community networks **
-This policy aims at fostering community networks to ensure the quality and safety of their 
-Expected outcome: Social Vulnerability reduction - meeting diverse emergency needs
-Concerns: Implementation/Enforcement – funds could not be available as soon as hazards hit, decreasing their effectivity. Not certain how groups would allocate funding. 
-Implementation: filter non 
-In implementation, we filter commercial buildings in low income regions, and slightly increase the height levels.
-
-**Policy 7: Urban farming programs**
-
-Expected outcome: Exposure Reduction - reserve of % of land to urban farming (by residents) in hazard-prone areas. Social Vulnerability reduction due to improved food security. 
-Concerns: Equity – who would benefit from policy in practice and have access to produce
-
-In implementating this policy, we change the occupancy type of 30% of the residulual buildings
-into agriculture. So the damage curves for the agricultural areas is much lower than residental types.
+This policy aims at fostering community networks to ensure the access to housing after disasters. This helps reducing the potential displacement.
 
 **Policy 8: Emergency cash transfers to vulnerable households**
-
-Expected outcome: Social Vulnerability reduction - strengthening of economic capacity. 
-Concerns: Implementation/Enforcement – funds could not be available as soon as hazards hit, decreasing their effectivity. Equity – ‘invisible residents’ (e.g., migrants) would lose benefit. 
-Implementation: damage curves of non-special buildings are suppressed.
+This policy aims at reducing potential displacement after disasters. 
+When applied, code levels are upgraded by increasing the median value of the CDFs 20%.
 
 **Policy 9: Waste collection and rivers cleaning program**
 
