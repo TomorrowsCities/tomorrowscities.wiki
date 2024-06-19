@@ -121,37 +121,34 @@ Uncertainty is not currently considered in the impact metric calculation process
 
 This policy modifies the vulnerability input for residential buildings, by:  
 
-Increasing the median values of earthquake fragility models by a user-defined proportion 
+* Increasing the median values of earthquake fragility models by a user-defined proportion 
 
-Increasing the depth values in flood vulnerability curves by a user-defined amount 
+* Increasing the depth values in flood vulnerability curves by a user-defined amount 
 
-**Policy 2: State-led upgrading/retrofitting of low-income/informal housing**
+**Policy 2: Housing retrofitting**
 
 This policy modifies the vulnerability input for residential buildings in low-income polygons by:  
 
-Increasing the median values of earthquake fragility models by a user-defined proportion 
+* Increasing the median values of earthquake fragility models by a user-defined proportion 
 
-Increasing the depth values in flood vulnerability curves by a user-defined amount  
+* Increasing the depth values in flood vulnerability curves by a user-defined amount 
 
-**Policy 3: Robust investment in WASH (water, sanitation and hygiene) and flood-control infrastructure**
+**Policy 3: Investment in water and sanitation**
+This policy is designed to reduce the flood inundation in the case study area by investing in drainage systems.
 
-When applied the expected outcome is exposure and Social Vulnerability reduction - decreased diseases, 
-casualties and other losses and damages in the event of floods due to better water and sewage management. 
+When applied, this policy reduces the exposed flood height level 20 cm for each building.
 
-Since the effect of this policy is very dramatic, 6 storeys are added.
+**Policy 4: Investments in road networks **
 
-**Policy 4: Investments in road networks and public spaces through conventional paving**
+This policy is aimed to increase the level of accessibility of the transportation network in the case of a hazard. 
+When applied, for earthquakes, the code levels of the bridges are upgraded (20% increase in median value of cumulative distribution function)
 
-Expected outcome: Exposure reduction - better mobility and more escape routes during hazard events. 
-Since the transportation network analysis is not done yet, we choose to improve the special
-facilities to mimic the stability of road networks.  In other works for flood hazard type, we decrese 
-the damage curve value for special facilities by increasing the height of the structures.
+When applied, for floods, the water depth threshold (1.5m) for culverts are increased 20 cm.
 
-**Policy 5: Shelter Law - All low-income and informal settlements should have physical and free access to community centres and shelters**
+**Policy 5: Access to more shelters**
+This policy is aimed to reduce displacement of the communities and ensure their access to schools and hospitals in the case of a hazard by providing temporary housing close to the residential locations.
 
-Expected outcome: Social Vulnerability reduction - reducing the effects of displacement and other issues such as food insecurity. 
-Concerns: Implementation/Enforcement – evidence that some shelters remain unfunded or little effective despite their physical existence 
-In implementation, we filter residential buildings in low income regions, and slightly increase the height levels.
+When applied, for the impact metrics of "access to schools", "unemployment" and "access to hospitals"; the component of residential building damage is disregarded and only the damage to schools, hospitals and transportation damages are considered.    
 
 **Policy 6: Funding community-based networks in low-income areas (holistic approaches)**
 
