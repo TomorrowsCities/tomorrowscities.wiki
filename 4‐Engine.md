@@ -160,7 +160,7 @@ we simply find centroid of the bridge and find closest intensity measure to the 
 
 
 ### Parameters
-As you may notice, there are several parameters used in the calculations. Let's summarize them here:
+There are several parameters used in the calculations. Let's summarize them here:
 
 * *flood_threshold_distance*: This parameter is buried inside the engine. It is used only in flood or debris flow calculations.
 If a nearest intensity measure obtained for a bridge or any other structure is above this threshold, then the structure is 
@@ -170,6 +170,7 @@ then structure is assumed to be out of service. Its default value is 1 which rep
 the structures having greater than slight damages is assumed to nonfunctional. 
 * *road_water_height_threshold* If a part of a road has water level greater than this threshold, we 
 asssume the road is flooded and hence does not provide service.
+* *preserve_edge_directions*: It is a boolean variable with a default of False. It only affects calculations on road and power networks. For those infrastructure types, the data is represented with a directed graphs. So, for each edge, we have a source and target nodes which implies  a direction from source to target. For road networks, especially, the direction is important and if a road is two-way, two edges needed to be defined in the road data. However, because of mistakes in data collection procedure, the data gathering team often disregard this fact and provide only one of them while the road is actually two-way. To eliminate this problem, the engine assumes that every edge is two-way. That's why the default value of this parameter is False meaning that every provided graph is assumed to be undirected. If *preserve_edge_directions* is set to True, the engine obeys the directions of the edged defined in the data.
 
 ## Remarks
 * In the exposure dataset, every household is associated with a unique hospital.
