@@ -8,6 +8,7 @@ For a typical analysis, you should prepare:
 * Exposure layers, such as buildings, land use, households, individuals, roads, or power infrastructure.
 * A vulnerability or fragility file that defines how the exposed assets are affected by the selected hazard.
 * Any supporting network files, such as road nodes, road edges, power nodes, or power edges, if the analysis includes infrastructure networks.
+* For more details on data preparation and requirements, check the Data section.
 
 Make sure that spatial files use the correct coordinate system and that tabular files include the required identifiers. For example, household records should be linkable to buildings, and individual records should be linkable to households or relevant facilities. If these relationships are missing or inconsistent, the Engine may load the files but may not be able to calculate all impact metrics.
 
