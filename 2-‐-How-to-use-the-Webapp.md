@@ -8,17 +8,21 @@ For a typical analysis, you should prepare:
 * Exposure layers, such as buildings, land use, households, individuals, roads, or power infrastructure.
 * A vulnerability or fragility file that defines how the exposed assets are affected by the selected hazard.
 * Any supporting network files, such as road nodes, road edges, power nodes, or power edges, if the analysis includes infrastructure networks.
-* For more details on data preparation and requirements, check the Data section.
+* For more details on data preparation and requirements, check the [Data](https://github.com/TomorrowsCities/tomorrowscities/wiki/3%E2%80%90Data) section.
 
 Make sure that spatial files use the correct coordinate system and that tabular files include the required identifiers. For example, household records should be linkable to buildings, and individual records should be linkable to households or relevant facilities. If these relationships are missing or inconsistent, the Engine may load the files but may not be able to calculate all impact metrics.
 
-Once the files are ready, open the Engine page in the web application.
+Once the files are ready, open the [Engine](https://webapp.tomorrowscities.org/engine) page in the web application.
 
 ### Importing your files
 
 After opening the Engine, start by loading the data needed for your analysis.
 
-Use the data import area to add files to the platform. You can either select available sample files from the sample dataset panel or upload your own prepared files. When using sample data, open the relevant case-study folder and load the required files one by one. When using your own data, drag and drop the files into the upload area or use the file-selection option if available.
+Use the data import area to add files to the platform. 
+
+<img width="293" height="700" alt="Screen Shot 2026-06-02 at 22 20 00" src="https://github.com/user-attachments/assets/2e613256-028e-4269-916a-2471ca206fcc" />
+
+You can either select available sample files from the cloud or upload your own prepared files. When using sample data from the cloud, open the relevant case-study folder and load the required files one by one. When using your own data, drag and drop the files into the upload area or use the file-selection option if available.
 
 After each file is imported, wait until the loading process finishes before importing the next file. Large hazard layers, raster files, or network datasets may take longer to load.
 
@@ -32,9 +36,15 @@ Before running a calculation, check that the imported data appears as expected.
 
 Use the map to confirm that spatial layers are displayed in the correct location. Zoom in and out to check whether the data aligns properly. If a building layer, hazard layer, road network, or land-use layer appears in the wrong location, the coordinate system or geometry may need to be corrected before continuing.
 
+<img width="1105" height="428" alt="Screen Shot 2026-06-02 at 23 10 29" src="https://github.com/user-attachments/assets/8cc709a8-a8a4-4891-92aa-8d68d3ad0204" />
+
 Use the layer controls to show and hide individual layers. This helps confirm which datasets have been loaded and whether they overlap correctly.
 
 Use the data table to inspect the imported records. Select each imported layer and review a few rows to make sure that the expected columns and values are present. For tabular datasets, this is especially important because they may not be visible on the map.
+
+
+https://github.com/user-attachments/assets/fcd48e06-9684-4048-8581-7f711b18c0c1
+
 
 Before moving to the calculation step, confirm that all required layers for the selected scenario are present. For example, a building-level flood-impact analysis should include the building layer, flood intensity layer, vulnerability data, and any household or individual data needed for social-impact metrics.
 
@@ -44,15 +54,17 @@ Once the required files are loaded, open the settings area of the Engine.
 
 Select the infrastructure type you want to analyse. Common options may include buildings, roads, or power infrastructure. The selected infrastructure determines which imported layers are used in the calculation and which outputs are generated.
 
-Then select the hazard type, such as flood or earthquake. The selected hazard should match the hazard layer and vulnerability or fragility file you imported. For example, if you imported flood-depth data and a flood vulnerability file, select flood as the hazard type.
+By default, Webapp identifies the type of hazard based on the data input and highlights the hazard type. The hazard should match the vulnerability or fragility file you imported. For example, if you imported flood-depth data and a flood vulnerability file, select flood as the hazard type.
 
-If the analysis requires additional assumptions, open the calculation parameters section. Review the available parameters before running the calculation. These may include hazard-specific settings, damage thresholds, accessibility assumptions, or metric-related parameters.
+If the analysis requires additional assumptions, open the calculation parameters section. Review the available parameters before running the calculation. These include hazard-specific settings, damage thresholds, accessibility assumptions, or metric-related parameters.
+
+<img width="241" height="593" alt="Screen Shot 2026-06-02 at 23 20 16" src="https://github.com/user-attachments/assets/44d9bf28-adae-4004-9219-81840aa98710" />
 
 For earthquake scenarios, check that the selected intensity unit matches the unit used in the input data. For flood scenarios, review depth thresholds and other flood-related parameters. Incorrect parameter settings can produce misleading results even when the data files are loaded successfully.
 
 ### Running the calculation
 
-After the data and settings are ready, start the analysis by clicking the calculation button.
+After the data and settings are ready, click the calculation button to start the analysis.
 
 While the calculation is running, wait for the process to complete. Do not refresh the page or remove layers during the calculation. Depending on the number of imported records and the size of the hazard data, the calculation may take some time.
 
@@ -83,6 +95,8 @@ The table is also useful for checking relationships between datasets. For exampl
 ### Reviewing metric outputs
 
 After the calculation, review the metric widgets or summary outputs shown by the Engine.
+
+<img width="1128" height="214" alt="Screen Shot 2026-06-02 at 23 31 54" src="https://github.com/user-attachments/assets/59f68ccb-2a29-4cdc-9e89-bc8919e17994" />
 
 These metrics summarise the calculated impacts. Depending on the data and selected analysis type, the platform may show values such as affected population, displaced people, households without access to facilities, workers affected, children without access to education, buildings damaged, or infrastructure elements affected.
 
