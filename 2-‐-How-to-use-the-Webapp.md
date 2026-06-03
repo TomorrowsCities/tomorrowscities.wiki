@@ -43,7 +43,8 @@ Use the layer controls to show and hide individual layers. This helps confirm wh
 Use the data table to inspect the imported records. Select each imported layer and review a few rows to make sure that the expected columns and values are present. For tabular datasets, this is especially important because they may not be visible on the map.
 
 
-https://github.com/user-attachments/assets/fcd48e06-9684-4048-8581-7f711b18c0c1
+https://github.com/user-attachments/assets/dddd5ce3-3cc9-4cf3-b422-c41f46055671
+
 
 
 Before moving to the calculation step, confirm that all required layers for the selected scenario are present. For example, a building-level flood-impact analysis should include the building layer, flood intensity layer, vulnerability data, and any household or individual data needed for social-impact metrics.
@@ -78,6 +79,10 @@ After the calculation completes, use the map as the first point of review.
 
 The map allows you to inspect the spatial distribution of the results. Affected buildings, damaged infrastructure, hazard intensity areas, or impacted network elements may be shown as result layers. Use zoom and pan controls to move between the full study area and specific neighbourhoods or assets.
 
+
+https://github.com/user-attachments/assets/6f8b5434-c518-447d-878b-f6e505b35c6a
+
+
 Turn layers on and off to compare inputs and outputs. For example, you may hide the hazard layer to see affected buildings more clearly, or show both the hazard and exposure layers to understand where damage has occurred.
 
 Click individual map features to inspect their attributes. This is useful when you want to understand the result for a specific building, road segment, power node, or other asset. The feature details may include the original input attributes together with the calculated output fields.
@@ -100,6 +105,9 @@ After the calculation, review the metric widgets or summary outputs shown by the
 
 These metrics summarise the calculated impacts. Depending on the data and selected analysis type, the platform may show values such as affected population, displaced people, households without access to facilities, workers affected, children without access to education, buildings damaged, or infrastructure elements affected.
 
+<img width="1475" height="511" alt="Screen Shot 2026-06-03 at 09 26 52" src="https://github.com/user-attachments/assets/e2c48511-78c3-413b-b516-10c5555704b1" />
+
+
 When reviewing metrics, pay attention to the map extent. Some outputs may reflect the currently visible map area rather than the entire dataset. To review total results for the full study area, zoom out so that the complete area of interest is visible.
 
 Use the metrics together with the map and data table. The metrics provide a summary, the map shows where the impacts occur, and the table provides the detailed records behind the results.
@@ -120,17 +128,22 @@ This step is useful for validating the results before exporting or reporting the
 
 ### Adjusting the analysis and recalculating
 
-If the results do not look correct, return to the settings and input data.
+If the results do not look correct, return to the settings and input data. Be aware that the Webapp computes as good as the quality of the datasets.
 
-Check whether the right hazard type and infrastructure type were selected. Then review the calculation parameters and confirm that they match the scenario you intended to model. If necessary, correct the input files, reload them, or adjust the parameters.
+To enhance your results, check whether the right hazard type and infrastructure type were selected. Then make sure that your vulnerability functions are representative of the spatial extent. Review the calculation parameters and confirm that they match the scenario you intended to model. If necessary, correct the input files, reload them, or adjust the parameters.
 
 After making changes, run the calculation again. The results should be reviewed again on the map, in the tables, and through the metric outputs.
 
 Do not assume that changing a parameter automatically updates the results. After changing data or settings, run the calculation again to generate updated outputs.
 
+CAUTION: Before running a new analysis or uploading data, hard refresh your browser to clear cache.
+
 ### Exporting the results
 
 Once the results have been reviewed, export the outputs you need for reporting or further analysis.
+
+<img width="1476" height="391" alt="Screen Shot 2026-06-03 at 09 34 21" src="https://github.com/user-attachments/assets/c2c3e9dc-8844-4409-b115-6c98cf917b25" />
+
 
 Select the result layer you want to export. Choose the available export format, such as GeoJSON for spatial analysis or CSV for tabular analysis. Save the exported file locally.
 
